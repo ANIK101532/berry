@@ -40,6 +40,6 @@
   },
   "dependencies": {
     "typanion": "^3.14.0",
-    "uuid": "^8.3.2"
+    "uuid": "^14.0.1"
   }
 }
